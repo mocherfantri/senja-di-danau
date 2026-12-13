@@ -1,0 +1,9 @@
+/* Senja di Danau — halaman panggung: canvas danau memenuhi jendela, tanpa gulir. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #1b1026; overflow: hidden; }
+#stage { position: fixed; inset: 0; display: grid; place-items: center;
+  background: radial-gradient(120% 90% at 50% 0%, #3a1c4d 0%, #1b1026 70%); }
+#lake { display: block; width: min(100vw, calc(100vh * 16 / 9)); height: auto;
+  aspect-ratio: 16 / 9; border-radius: 6px; box-shadow: 0 18px 60px rgba(0,0,0,.55);
+  cursor: crosshair; touch-action: none; user-select: none; -webkit-user-select: none; }
+#fallback { display: none; color: #f6d9a8; font-family: Georgia, serif; }
